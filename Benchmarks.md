@@ -28,8 +28,8 @@ Server=True
 | uuid_ToString_B | 21.92 ns | 0.081 ns | 0.076 ns | 0.0002 |     - |     - |     104 B |
 | guid_ToString_P | 26.88 ns | 0.048 ns | 0.045 ns | 0.0002 |     - |     - |     104 B |
 | uuid_ToString_P | 22.43 ns | 0.079 ns | 0.074 ns | 0.0002 |     - |     - |     104 B |
-| guid_ToString_X | 36.29 ns | 0.140 ns | 0.131 ns | 0.0002 |     - |     - |     160 B |
-| uuid_ToString_X | 25.43 ns | 0.084 ns | 0.079 ns | 0.0003 |     - |     - |     160 B |
+| guid_ToString_X | 36.65 ns | 0.188 ns | 0.176 ns | 0.0003 |     - |     - |     160 B |
+| uuid_ToString_X | 25.48 ns | 0.098 ns | 0.087 ns | 0.0003 |     - |     - |     160 B |
 
 ## TryParse
 |          Method |      Mean |    Error |   StdDev | Gen 0 | Gen 1 | Gen 2 | Allocated |
