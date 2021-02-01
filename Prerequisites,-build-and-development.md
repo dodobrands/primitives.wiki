@@ -14,5 +14,4 @@ dotnet build
 
 # Development
 1. [Build project from IDE](#building-from-ide) with instructions above
-2. Unload **Dodo.Primitives.IL** (Right click - Unload project)
-3. Done)
+2. Done)
