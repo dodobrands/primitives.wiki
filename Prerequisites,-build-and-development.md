@@ -1,17 +1,18 @@
 # Prerequisites
-* [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core) version that specified in [global.json](https://github.com/dodopizza/primitives/blob/master/global.json) under **"sdk:version"**
+
+- [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
+- [.NET 7.0 SDK](https://dotnet.microsoft.com/download/dotnet/7.0)
 
 # Building from CLI
+
 ```bash
-git clone git@github.com:dodopizza/primitives.git
+git clone https://github.com/dodopizza/primitives.git
 cd ./primitives/src
 dotnet build
 ```
-# Building from IDE
-1. Clone repository `git clone git@github.com:dodopizza/primitives.git`
-2. Open **./src/Dodo.Primitives.sln** with [Microsoft Visual Studio 2019 or higher](https://visualstudio.microsoft.com/downloads) or [Jetbrains Rider 2020 or higher](https://www.jetbrains.com/rider/)
-3. Rebuild Solution (Right click on solution in solution explorer - Rebuild Solution)
 
-# Development
-1. [Build project from IDE](#building-from-ide) with instructions above
-2. Done)
+# Building from IDE
+
+1. Clone repository `git clone https://github.com/dodopizza/primitives.git`
+2. Open **./src/Dodo.Primitives.sln** with [Microsoft Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads) or [Jetbrains Rider 2022.2.4 or higher](https://www.jetbrains.com/rider/)
+3. Rebuild Solution (Right click on solution in solution explorer - Rebuild Solution)
