@@ -14,5 +14,5 @@ dotnet build
 # Building from IDE
 
 1. Clone repository `git clone https://github.com/dodopizza/primitives.git`
-2. Open **./src/Dodo.Primitives.sln** with [Microsoft Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads) or [Jetbrains Rider 2022.2.4 or higher](https://www.jetbrains.com/rider/)
+2. Open **./src/Dodo.Primitives.sln** with [Microsoft Visual Studio 2022 17.7 or higher](https://visualstudio.microsoft.com/downloads) or [Jetbrains Rider 2023.2 or higher](https://www.jetbrains.com/rider/)
 3. Rebuild Solution (Right click on solution in solution explorer - Rebuild Solution)
