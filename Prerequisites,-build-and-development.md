@@ -1,7 +1,7 @@
 # Prerequisites
 
 - [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
-- [.NET 7.0 SDK](https://dotnet.microsoft.com/download/dotnet/7.0)
+- [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
 # Building from CLI
 
@@ -14,5 +14,5 @@ dotnet build
 # Building from IDE
 
 1. Clone repository `git clone https://github.com/dodopizza/primitives.git`
-2. Open **./src/Dodo.Primitives.sln** with [Microsoft Visual Studio 2022 17.7 or higher](https://visualstudio.microsoft.com/downloads) or [Jetbrains Rider 2023.2 or higher](https://www.jetbrains.com/rider/)
+2. Open **./src/Dodo.Primitives.sln** with [Microsoft Visual Studio 2022 17.8 or higher](https://visualstudio.microsoft.com/downloads) or [Jetbrains Rider 2023.2 or higher](https://www.jetbrains.com/rider/)
 3. Rebuild Solution (Right click on solution in solution explorer - Rebuild Solution)
